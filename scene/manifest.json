@@ -3,7 +3,7 @@
  "stub": false,
  "title": "South Fork San Gabriel River × Larkspur",
  "place": "Leander, Williamson County, Texas",
- "packed": "2026-11-17",
+ "packed": "2026-11-18",
  "frame": {
   "crs": "EPSG:26914",
   "units": "m",
@@ -3721,6 +3721,17 @@
   "snapshot": "live_snapshot_json",
   "history": "gauge_history_json"
  },
+ "events": [
+  {
+   "id": "flood-2025-07",
+   "title": "The July 2025 flood on the South Fork San Gabriel (replay)",
+   "asset": "event_flood_2025_07_json",
+   "start": "2025-07-04T12:00-05:00",
+   "end": "2025-07-06T12:00-05:00",
+   "illustrative": true,
+   "stub": false
+  }
+ ],
  "attribution": [
   "USGS 3DEP",
   "TxGIO lidar 2024",
@@ -4081,16 +4092,22 @@
   },
   "live_snapshot_json": {
    "url": "live_snapshot_json.json",
-   "bytes": 332,
-   "sha256": "3cebaa0ef28347518504d06fb4c8e392b57564d9d5fa52307d4da00582ae5646",
+   "bytes": 333,
+   "sha256": "d7aaf6a8e6bd14cedf9d1e3295683461206f19b4c5e8daeea81696fcd344e4a2",
    "mime": "application/json"
   },
   "gauge_history_json": {
    "url": "gauge_history_json.json",
-   "bytes": 109902,
-   "sha256": "a963a7c60d57ec9b7693f8a94a6982ea9995b391f48bb738b2084f7a7ea63edf",
+   "bytes": 109977,
+   "sha256": "c350a02067e556fc72b2d4eca76731a16bf0deef7f4ebf6e5f1aaed981195d27",
+   "mime": "application/json"
+  },
+  "event_flood_2025_07_json": {
+   "url": "event_flood_2025_07_json.json",
+   "bytes": 36660,
+   "sha256": "0814f00d10c47ba675f013cbd86500f96ddd65c1dee1d54997f9acd909dfbc40",
    "mime": "application/json"
   }
  },
- "totalBytes": 31665859
+ "totalBytes": 31702595
 }
