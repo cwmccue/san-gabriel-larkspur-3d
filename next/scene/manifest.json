@@ -4125,6 +4125,12 @@
    "bytes": 47787,
    "sha256": "a6b724e6521f8d85a141d4fc15b944f7c580555c9327705267819b3f52194f6b",
    "mime": "application/json"
+  },
+  "journey_json": {
+   "url": "journey_json.json",
+   "bytes": 162605,
+   "sha256": "261bb16721bec2f542e242831f7e401a7074fc4a601362fe6df7a96b5400b7ef",
+   "mime": "application/json"
   }
  },
  "rainpath": {
@@ -4152,5 +4158,19 @@
    "asset": "rainpath_nldi_json"
   }
  },
- "totalBytes": 33043501
+ "journey": {
+  "asset": "journey_json",
+  "tiles": {
+   "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png",
+   "enc": "terrarium",
+   "zmin": 6,
+   "zmax": 12,
+   "attribution": "Terrain: Mapzen / AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1 and others)",
+   "doc": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md"
+  },
+  "km": 699.5,
+  "stub": false,
+  "source": "scripts/41_gulf_route.py: NLDI downstream-main flowlines from the scene outlet to the Gulf, elevations from the Terrarium tiles, places / segments / ecoregions sourced in the file"
+ },
+ "totalBytes": 33206106
 }
