@@ -4131,6 +4131,18 @@
    "bytes": 162605,
    "sha256": "261bb16721bec2f542e242831f7e401a7074fc4a601362fe6df7a96b5400b7ef",
    "mime": "application/json"
+  },
+  "journey_ctx_json": {
+   "url": "journey_ctx_json.json",
+   "bytes": 1286389,
+   "sha256": "271bd461e8e76263555f4099f1693b255973e6fb9777a382fcf483205df598de",
+   "mime": "application/json"
+  },
+  "journey_landcover": {
+   "url": "journey_landcover.png",
+   "bytes": 2306085,
+   "sha256": "df8faae04e0a3539f7b9248917ddbc2ac552a25dca2b3f0a66bb6a87adec5af0",
+   "mime": "image/png"
   }
  },
  "rainpath": {
@@ -4170,7 +4182,52 @@
   },
   "km": 699.5,
   "stub": false,
-  "source": "scripts/41_gulf_route.py: NLDI downstream-main flowlines from the scene outlet to the Gulf, elevations from the Terrarium tiles, places / segments / ecoregions sourced in the file"
+  "source": "scripts/41_gulf_route.py: NLDI downstream-main flowlines from the scene outlet to the Gulf, elevations from the Terrarium tiles, places / segments / ecoregions sourced in the file",
+  "context": {
+   "asset": "journey_ctx_json",
+   "layers": [
+    "counties",
+    "huc12",
+    "huc4",
+    "huc8",
+    "other",
+    "places",
+    "roads",
+    "water"
+   ],
+   "landcover": {
+    "asset": "journey_landcover",
+    "w": 3653,
+    "h": 3041,
+    "bbox": [
+     -98.253,
+     28.5161,
+     -94.9653,
+     31.253
+    ],
+    "classes": [
+     "nodata",
+     "water",
+     "developed",
+     "forest",
+     "shrub",
+     "grass",
+     "crops",
+     "wetland",
+     "barren"
+    ],
+    "source": "NLCD 2021 Land Cover (CONUS), MRLC WCS, 30 m; majority of 3x3 samples per output pixel"
+   },
+   "attribution": [
+    "NLCD 2021, USGS / MRLC (public domain)",
+    "US Census Bureau (public domain): TIGER/Line 2023 primary and secondary roads",
+    "US Census Bureau (public domain): TIGERweb 2020 places, Population Estimates 2024 (incorporated places) / 2020 Census (CDPs)",
+    "US Census Bureau (public domain): cartographic boundary file 2023, 1:500k",
+    "USGS National Hydrography / Watershed Boundary Dataset (public domain)",
+    "USGS National Hydrography Dataset (public domain)",
+    "Wikidata (CC0) items with English Wikipedia articles near the route; parks / dams also from © OpenStreetMap contributors (ODbL). No blurbs (name, kind, route km only)"
+   ]
+  }
  },
- "totalBytes": 33206106
+ "totalBytes": 36798580
 }
