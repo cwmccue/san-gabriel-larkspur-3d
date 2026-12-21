@@ -4143,6 +4143,12 @@
    "bytes": 2306085,
    "sha256": "df8faae04e0a3539f7b9248917ddbc2ac552a25dca2b3f0a66bb6a87adec5af0",
    "mime": "image/png"
+  },
+  "flow_json": {
+   "url": "flow_json.json",
+   "bytes": 13642,
+   "sha256": "ab5de9fb70623393b8070e0b56e594a96a6e27f80d1603f28c2ba653080bce44",
+   "mime": "application/json"
   }
  },
  "rainpath": {
@@ -4229,5 +4235,12 @@
    ]
   }
  },
- "totalBytes": 36798580
+ "flow": {
+  "asset": "flow_json",
+  "gauge": "08104870",
+  "source_gauge": "08104900",
+  "fetched": "2026-12-20",
+  "stub": false
+ },
+ "totalBytes": 36812222
 }
